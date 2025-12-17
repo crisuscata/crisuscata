@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=250&section=header&text=Hola,%20soy%20Cristian&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Senior%20Developer%20%7C%20AI%20Creator%20%7C%20Tech%20Builder&descAlignY=55&descAlign=50" alt="Header" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=250&section=header&text=Hola,%20soy%20Cristian%20Uscata&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Senior%20Developer%20%7C%20AI%20Creator%20%7C%20Tech%20Builder&descAlignY=55&descAlign=50" alt="Header" width="100%"/>
 </div>
 ## 👨‍💻 Sobre mí
 
