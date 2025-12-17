@@ -1,15 +1,16 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=250&section=header&text=Hola,%20soy%20Cristian%20Uscata&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Senior%20Developer%20%7C%20AI%20Creator%20%7C%20Tech%20Builder&descAlignY=55&descAlign=50" alt="Header" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=250&section=header&text=Hi,%20I'm%20Cristian%20Uscata&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Senior%20Engineer%20%7C%20AI%20Creator%20%7C%20Tech%20Builder&descAlignY=55&descAlign=50" alt="Header" width="100%"/>
 </div>
-## 👨‍💻 Sobre mí
 
-Soy **ingeniero de software senior** con más de **10 años de experiencia** construyendo **sistemas escalables, arquitecturas modernas y soluciones basadas en inteligencia artificial**.
+## 👨‍💻 About Me
 
-Me especializo en la intersección entre **desarrollo backend, automatización, IA aplicada y producto digital**, con un enfoque claro en **impacto real, eficiencia y crecimiento**. He trabajado en entornos corporativos, financieros y gubernamentales, diseñando soluciones robustas que operan a escala.
+I am a **Senior Software Engineer** with **10+ years of experience** building **scalable systems, modern architectures, and AI-driven solutions**.
 
-- 🔭 **Actualmente trabajando en:** automatización con IA, generación de video, agentes inteligentes y herramientas basadas en LLMs  
-- 🌱 **Explorando activamente:** arquitectura de LLMs, AI Agents, MLOps y growth impulsado por datos  
-- 💡 **Intereses clave:** software escalable, microservicios, integración de sistemas, algoritmos de recomendación y productos tech con visión de negocio
+I specialize in the intersection of **backend development, automation, applied AI, and digital product**, with a sharp focus on **real-world impact, efficiency, and growth**. I have worked across corporate, financial, and government sectors, designing robust solutions that operate at scale.
+
+- 🔭 **Currently working on:** AI automation, video generation pipelines, intelligent agents, and LLM-based tools.
+- 🌱 **Actively exploring:** LLM architecture, AI Agents, MLOps, and data-driven growth strategies.
+- 💡 **Key interests:** Scalable software, microservices, system integration, recommendation algorithms, and tech products with business vision.
 
 ---
 
@@ -45,17 +46,17 @@ Me especializo en la intersección entre **desarrollo backend, automatización, 
 
 ---
 
-## 🚀 En qué puedo aportar valor
+## 🚀 What I Bring to the Table
 
-- Diseño de **arquitecturas backend y microservicios**
-- Integración de **IA y LLMs en productos reales**
-- Automatización de procesos y generación de contenido
-- Optimización de sistemas para **escala y performance**
-- Visión técnica alineada a **negocio y crecimiento**
+- **Backend Architecture & Microservices** design.
+- Integration of **AI & LLMs into real-world products**.
+- Process automation and content generation pipelines.
+- System optimization for **scale and high performance**.
+- Technical vision aligned with **business goals and growth**.
 
 ---
 
-## 🔗 Conectemos
+## 🔗 Let's Connect
 
 <div align="center">
   <a href="https://www.linkedin.com/in/crisuscata/" target="_blank">
